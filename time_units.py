@@ -1,0 +1,25 @@
+"""Convert durations between seconds, minutes and hours."""
+
+
+def seconds_to_minutes(seconds):
+    """
+    >>> seconds_to_minutes(90)
+    1.5
+    """
+    return seconds / 60
+
+
+def minutes_to_seconds(minutes):
+    """
+    >>> minutes_to_seconds(1.5)
+    90.0
+    """
+    return minutes * 60
+
+
+def hours_to_minutes(hours):
+    """
+    >>> hours_to_minutes(2)
+    120
+    """
+    return hours * 60
